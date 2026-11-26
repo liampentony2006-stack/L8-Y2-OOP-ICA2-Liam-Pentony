@@ -1,4 +1,4 @@
-package ica2.model;
+package ica2.api;
 
 import ica2.model.Agent;
 import ica2.model.Status;
@@ -182,7 +182,7 @@ public interface HelpDesk {
     //                             Constraint: must not examine every ticket
     //                             on the desk.
     //   [Core]     findAll        Returns every ticket that matches a
-    //                             ica2.model.TicketFilter, in desk order.
+    //                             ica2.api.TicketFilter, in desk order.
     //   [Extended] findAll        An overload that also takes an ordering
     //                             and returns the matches in that order.
     //

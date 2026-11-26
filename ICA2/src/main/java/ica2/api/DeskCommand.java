@@ -1,4 +1,4 @@
-package ica2.model;
+package ica2.api;
 
 /**
  * A single, reversible change to the help desk, such as changing a
